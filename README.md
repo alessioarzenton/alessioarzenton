@@ -1,21 +1,33 @@
 # Hi, I'm Alessio 👋
 
-Web Developer specializing in PHP, WordPress and Laravel.
+Full-stack developer at [Net7](https://www.netseven.it) in Pisa, Italy. I build websites, portals and web applications for public bodies and companies, and integrate AI features into them.
 
-I work for a software development company, building custom web solutions. I use Claude Code and AI agents daily as development support tools.
+## What I do
+
+- **Modern WordPress**: Bedrock, Sage, Blade and ACF Composer, with Laravel components through Acorn
+- **Applied AI**: RAG assistants with Cheshire Cat AI, Azure OpenAI and Qdrant, React chat widgets, and Python data pipelines with Dagster
+- **Quality**: performance, accessibility (WCAG and the Italian AgID guidelines) and maintainable code
+- **AI-assisted development**: I work from specs (OpenSpec) with Claude Code, then check the code with tests and review before it ships
 
 ## Stack
 
-**Backend** — PHP · WordPress · Laravel · MySQL
+**Backend**: PHP · Laravel (Acorn) · WordPress · MySQL · Python
 
-**Frontend** — React · Tailwind CSS · Alpine · Blade
+**Frontend**: JavaScript · Tailwind CSS · Blade · Vite · React and TypeScript (basics)
 
-**WordPress** — Roots Bedrock · Roots Sage
+**AI and data**: Cheshire Cat AI · Azure OpenAI · Qdrant · Dagster · n8n
 
-**Tools** — Git · Docker · Vite · Composer
+**Tooling**: Docker · DDEV · GitLab CI · Pest · Composer
 
-**AI** — Claude Code · AI Agents
+## Projects
+
+- [claude-code-wp-toolkit](https://github.com/alessioarzenton/claude-code-wp-toolkit): starter kit to configure Claude Code for WordPress projects (Bedrock and standard)
+- [alessioarzenton.github.io](https://github.com/alessioarzenton/alessioarzenton.github.io): my portfolio, built with React, Vite and Tailwind CSS
+
+## Background
+
+Developer since 2020, after ten years in a technical industrial role. Since 2026 I've been studying Computer Science at the University of Pisa alongside work, and I'm currently exploring AI agents with Agno and AgentOS.
 
 ## Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alessioarzenton/)
+[Portfolio](https://alessioarzenton.github.io) · [LinkedIn](https://www.linkedin.com/in/alessioarzenton/)
